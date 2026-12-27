@@ -100,6 +100,15 @@ const Contact = () => {
               LinkedIn <MdArrowOutward />
             </a>
             <a
+              href={config.contact.resume}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Resume (PDF) <MdArrowOutward />
+            </a>
+            <a
               href={`mailto:${config.contact.email}`}
               data-cursor="disable"
               className="contact-social"

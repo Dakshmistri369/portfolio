@@ -31,13 +31,15 @@ const Landing = ({ children }: PropsWithChildren) => {
           </div>
           {/* Mobile photo - shows only on mobile when 3D character is hidden */}
           <div className="mobile-photo">
-            <img
-              src="/images/mypic.jpeg"
-              alt={config.developer.fullName}
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-            />
+            <div className="mobile-avatar-frame">
+              <img
+                src="/images/mypic.jpeg"
+                alt={config.developer.fullName}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </div>
           </div>
         </div>
         {children}

@@ -18,7 +18,7 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "Software Developer with hands-on experience across full-stack web development, backend architecture, and applied machine learning. Skilled in JavaScript, TypeScript, Python, C#, and the .NET ecosystem, with project experience building AI-powered security tooling, Retrieval-Augmented Generation (RAG) systems, multilingual NLP pipelines, and voice-enabled AI applications alongside REST APIs, microservices, and cloud-based deployments (Supabase, Firebase, AWS, Azure). Writes clean, maintainable code following SOLID principles and Agile practices, with a strong record of hackathon participation and rapid prototyping."
+        description: "Aspiring AI Research Intern and Computer Engineering undergraduate (B.Tech, expected 2027) focused on natural language processing, Retrieval-Augmented Generation (RAG), speech pipelines, and LLM-powered analysis systems. Experienced in building end-to-end Python prototypes—including a bilingual Gujarati voice-first RAG advisory platform, a benchmarked local CPU/int8 voice assistant with 98/98 passing tests, and an asynchronous repository security analyzer powered by NVIDIA Nemotron—using PyTorch, Hugging Face, Whisper, BAAI/bge-m3 embeddings, and Supabase pgvector. Committed to rigorous experimentation, clear technical documentation, and turning research ideas into measurable, reliable systems."
     },
     experiences: [
         {
@@ -111,7 +111,8 @@ export const config = {
         phone: "+91 9510902912",
         github: "https://github.com/Dakshmistri369",
         linkedin: "https://linkedin.com/in/daksh-mistri",
-        location: "Mehsana, Gujarat, India"
+        location: "Mehsana, Gujarat, India",
+        resume: "/Daksh_Mistri_AI_Research_Engineer_Resume.pdf"
     },
     skills: {
         develop: {

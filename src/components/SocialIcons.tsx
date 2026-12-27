@@ -78,7 +78,10 @@ const SocialIcons = () => {
       </div>
       <a 
         className="resume-button" 
-        href={`mailto:${config.contact.email}?subject=Resume%20Request`} 
+        href={config.contact.resume}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View Resume (PDF)"
         data-cursor="disable"
       >
         <HoverLinks text="RESUME" />
